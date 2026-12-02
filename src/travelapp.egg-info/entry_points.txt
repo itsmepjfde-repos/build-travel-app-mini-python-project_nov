@@ -1,0 +1,2 @@
+[console_scripts]
+travelapp-cli = travelapp.cli:main

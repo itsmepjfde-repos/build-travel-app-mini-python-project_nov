@@ -1,0 +1,67 @@
+[
+  {
+    "customer_id": "C001",
+    "name": "Ananya Rao",
+    "email": "ananya.rao@example.com"
+  },
+  {
+    "customer_id": "C002",
+    "name": "Rohan Mehta",
+    "email": "rohan.mehta@example.com"
+  },
+  {
+    "customer_id": "C003",
+    "name": "Meera Iyer",
+    "email": "meera.iyer@example.com"
+  },
+  {
+    "customer_id": "C004",
+    "name": "Arjun Nair",
+    "email": "arjun.nair@example.com"
+  },
+  {
+    "customer_id": "C005",
+    "name": "Sara Khan",
+    "email": "sara.khan@example.com"
+  },
+  {
+    "customer_id": "C006",
+    "name": "Vikram Das",
+    "email": "vikram.das@example.com"
+  },
+  {
+    "customer_id": "C007",
+    "name": "Neha Shah",
+    "email": "neha.shah@example.com"
+  },
+  {
+    "customer_id": "C008",
+    "name": "Kabir Sen",
+    "email": "kabir.sen@example.com"
+  },
+  {
+    "customer_id": "C009",
+    "name": "Diya Patel",
+    "email": "diya.patel@example.com"
+  },
+  {
+    "customer_id": "C010",
+    "name": "Ishaan Roy",
+    "email": "ishaan.roy@example.com"
+  },
+  {
+    "customer_id": "C011",
+    "name": "Tara Menon",
+    "email": "tara.menon@example.com"
+  },
+  {
+    "customer_id": "C012",
+    "name": "Aarav Joshi",
+    "email": "aarav.joshi@example.com"
+  },
+  {
+    "customer_id": "C013",
+    "name": "name1",
+    "email": "name1@gmail.com"
+  }
+]

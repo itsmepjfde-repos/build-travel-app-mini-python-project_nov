@@ -1,0 +1,106 @@
+[
+  {
+    "booking_id": "B001",
+    "customer_id": "C001",
+    "booking_type": "flight",
+    "item_id": "FL101",
+    "amount": 4500.0,
+    "status": "paid"
+  },
+  {
+    "booking_id": "B002",
+    "customer_id": "C002",
+    "booking_type": "hotel",
+    "item_id": "HT202",
+    "amount": 5400.0,
+    "status": "pending"
+  },
+  {
+    "booking_id": "B003",
+    "customer_id": "C003",
+    "booking_type": "flight",
+    "item_id": "FL104",
+    "amount": 6100.0,
+    "status": "pending"
+  },
+  {
+    "booking_id": "B004",
+    "customer_id": "C004",
+    "booking_type": "hotel",
+    "item_id": "HT203",
+    "amount": 4100.0,
+    "status": "paid"
+  },
+  {
+    "booking_id": "B005",
+    "customer_id": "C005",
+    "booking_type": "flight",
+    "item_id": "FL106",
+    "amount": 5800.0,
+    "status": "pending"
+  },
+  {
+    "booking_id": "B006",
+    "customer_id": "C006",
+    "booking_type": "hotel",
+    "item_id": "HT208",
+    "amount": 6200.0,
+    "status": "pending"
+  },
+  {
+    "booking_id": "B007",
+    "customer_id": "C007",
+    "booking_type": "flight",
+    "item_id": "FL108",
+    "amount": 3900.0,
+    "status": "paid"
+  },
+  {
+    "booking_id": "B008",
+    "customer_id": "C008",
+    "booking_type": "hotel",
+    "item_id": "HT209",
+    "amount": 3500.0,
+    "status": "pending"
+  },
+  {
+    "booking_id": "B009",
+    "customer_id": "C009",
+    "booking_type": "flight",
+    "item_id": "FL110",
+    "amount": 3200.0,
+    "status": "pending"
+  },
+  {
+    "booking_id": "B010",
+    "customer_id": "C010",
+    "booking_type": "hotel",
+    "item_id": "HT201",
+    "amount": 3200.0,
+    "status": "paid"
+  },
+  {
+    "booking_id": "B011",
+    "customer_id": "C011",
+    "booking_type": "flight",
+    "item_id": "FL112",
+    "amount": 2800.0,
+    "status": "pending"
+  },
+  {
+    "booking_id": "B012",
+    "customer_id": "C012",
+    "booking_type": "hotel",
+    "item_id": "HT212",
+    "amount": 2600.0,
+    "status": "pending"
+  },
+  {
+    "booking_id": "B013",
+    "customer_id": "C004",
+    "booking_type": "hotel",
+    "item_id": "HT206",
+    "amount": 3900.0,
+    "status": "pending"
+  }
+]

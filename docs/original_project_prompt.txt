@@ -1,0 +1,130 @@
+Create a **Python Travel Booking Application** for learning Python fundamentals such as **modules, functions, imports, packages, JSON handling, logging, and code organisation**.
+
+### Objective
+Build a small console-based travel booking system with realistic structure, suitable for teaching beginners how Python projects are organised across multiple files.
+
+### Requirements
+
+#### Project Structure
+Organise the application into multiple modules:
+
+- `main.py` → Application entry point
+- `flights.py` → Flight search and booking functions
+- `hotels.py` → Hotel search and booking functions
+- `payments.py` → Payment processing functions
+- `customers.py` → Customer management functions
+- `utils/logger.py` → Common logging utility
+- `data/` folder → JSON files containing sample data
+
+#### JSON Data Files
+Store mock data in separate JSON files:
+
+- `flights.json`
+- `hotels.json`
+- `customers.json`
+- `bookings.json`
+
+Keep approximately 10-15 records per file.
+
+### Functional Requirements
+
+#### Flight Module
+Functions:
+- `get_all_flights()`
+- `search_flights(source, destination)`
+- `get_flight_by_id(flight_id)`
+- `book_flight(customer_id, flight_id)`
+
+#### Hotel Module
+Functions:
+- `get_all_hotels()`
+- `search_hotels(city)`
+- `get_hotel_by_id(hotel_id)`
+- `book_hotel(customer_id, hotel_id)`
+
+#### Customer Module
+Functions:
+- `register_customer()`
+- `get_customer()`
+- `list_customers()`
+
+#### Payment Module
+Functions:
+- `calculate_total_amount()`
+- `process_payment()`
+- `generate_receipt()`
+
+### Logging Requirements
+
+Use Python's built-in `logging` module.
+
+Add meaningful DEBUG, INFO, WARNING and ERROR messages throughout the application.
+
+Examples:
+- "Loading flights from JSON file"
+- "Searching flights from Chennai to Mumbai"
+- "Flight FL101 found"
+- "Payment initiated"
+- "Booking completed successfully"
+- "Customer not found"
+
+### Imports Demonstration
+
+Show different import styles:
+
+```python
+import flights
+
+from hotels import search_hotels
+
+from payments import process_payment
+
+import customers as cust
+```
+
+### Main Menu
+
+Implement a menu-driven console application:
+
+1. Search Flights
+2. Book Flight
+3. Search Hotels
+4. Book Hotel
+5. Register Customer
+6. Make Payment
+7. View Bookings
+8. Exit
+
+### Teaching Focus
+
+Use this project to clearly demonstrate:
+
+- Python modules
+- Functions
+- Function parameters and return values
+- Imports and aliases
+- JSON file handling
+- Exception handling
+- Logging
+- Separation of concerns
+- Basic project structure
+
+### Coding Guidelines
+
+- Keep code beginner-friendly.
+- Add detailed comments explaining every function.
+- Use type hints wherever possible.
+- Implement basic validation and error handling.
+- Avoid databases; use only JSON files.
+- Keep business logic simple and easy to understand.
+
+### Deliverables
+
+Generate:
+1. Complete folder structure
+2. Code for every Python file
+3. Sample JSON data
+4. Execution flow explanation
+5. Example console output with debug logs enabled
+
+The generated project should be runnable immediately after copying the files into a folder.

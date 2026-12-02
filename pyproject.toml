@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "travelapp"
+version = "0.1.0"
+description = "MySQL-backed travel booking API and Streamlit client"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi==0.165.0",
+    "mysql-connector-python==26.10.0",
+    "python-dotenv==1.2.4",
+    "requests==2.34.2",
+    "streamlit==1.67.0",
+    "uvicorn==0.55.0",
+]
+
+[project.scripts]
+travelapp-cli = "travelapp.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

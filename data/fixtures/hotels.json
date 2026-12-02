@@ -1,0 +1,86 @@
+[
+  {
+    "hotel_id": "HT201",
+    "name": "Marina Comfort Inn",
+    "city": "Chennai",
+    "nightly_rate": 3200.0,
+    "rooms_available": 8
+  },
+  {
+    "hotel_id": "HT202",
+    "name": "Harbour View Hotel",
+    "city": "Mumbai",
+    "nightly_rate": 5400.0,
+    "rooms_available": 5
+  },
+  {
+    "hotel_id": "HT203",
+    "name": "Garden City Stay",
+    "city": "Bengaluru",
+    "nightly_rate": 4100.0,
+    "rooms_available": 7
+  },
+  {
+    "hotel_id": "HT204",
+    "name": "Capital Residency",
+    "city": "Delhi",
+    "nightly_rate": 4800.0,
+    "rooms_available": 6
+  },
+  {
+    "hotel_id": "HT205",
+    "name": "Pearl City Suites",
+    "city": "Hyderabad",
+    "nightly_rate": 3600.0,
+    "rooms_available": 9
+  },
+  {
+    "hotel_id": "HT206",
+    "name": "Howrah Riverside Hotel",
+    "city": "Kolkata",
+    "nightly_rate": 3900.0,
+    "rooms_available": 3
+  },
+  {
+    "hotel_id": "HT207",
+    "name": "Old Town Guesthouse",
+    "city": "Pune",
+    "nightly_rate": 2800.0,
+    "rooms_available": 10
+  },
+  {
+    "hotel_id": "HT208",
+    "name": "Beachside Retreat",
+    "city": "Goa",
+    "nightly_rate": 6200.0,
+    "rooms_available": 3
+  },
+  {
+    "hotel_id": "HT209",
+    "name": "Pink City Hotel",
+    "city": "Jaipur",
+    "nightly_rate": 3500.0,
+    "rooms_available": 8
+  },
+  {
+    "hotel_id": "HT210",
+    "name": "Lakefront Rooms",
+    "city": "Udaipur",
+    "nightly_rate": 4300.0,
+    "rooms_available": 5
+  },
+  {
+    "hotel_id": "HT211",
+    "name": "Hilltop Lodge",
+    "city": "Shimla",
+    "nightly_rate": 5100.0,
+    "rooms_available": 4
+  },
+  {
+    "hotel_id": "HT212",
+    "name": "Temple View Stay",
+    "city": "Madurai",
+    "nightly_rate": 2600.0,
+    "rooms_available": 11
+  }
+]

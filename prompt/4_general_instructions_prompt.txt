@@ -1,0 +1,74 @@
+Create a maintainable modular-monolith Travel Booking application using
+Python, FastAPI, MySQL, and Streamlit. This is a recreation of the project,
+not a request to modify an existing source project. Keep the design suitable
+for a small production-oriented application while remaining understandable.
+
+## Required structure
+
+Use a `src/` layout and package imports; do not modify `sys.path` at runtime.
+Organize the project approximately as follows:
+
+```text
+Travelapp/
+├── pyproject.toml
+├── README.md
+├── .env.example
+├── migrations/
+│   └── versions/
+├── prompt/
+├── apps/
+│   └── streamlit/
+├── data/
+│   └── fixtures/
+├── src/
+│   └── travelapp/
+│       ├── main.py
+│       ├── cli.py
+│       ├── api/v1/routes/
+│       ├── schemas/
+│       ├── services/
+│       ├── repositories/
+│       ├── db/
+│       └── core/
+└── tests/
+    ├── unit/
+    ├── integration/
+    └── api/
+```
+
+Keep HTTP handling in route modules, input/output validation in Pydantic
+schemas, business rules and transaction orchestration in services, SQL in
+repositories, and connection/configuration code in `db/` and `core/`.
+Avoid unnecessary abstractions and microservices.
+
+## Application behavior
+
+The app manages customers, flights, hotels, bookings, and simple simulated
+payments. A booking is either for a flight or a hotel, hotel bookings are for
+one night, and payment marks a pending booking as paid; do not integrate a
+real payment provider. Preserve these operations: customer registration,
+lookup and listing; flight/hotel list, search, detail and booking; booking
+listing; payment total and processing. The FastAPI routes use the `/api/v1`
+prefix. Streamlit is an HTTP client and must not query MySQL directly.
+
+Use MySQL Connector/Python, a connection pool, parameterized SQL, explicit
+transaction boundaries, safe rollback/cleanup, and appropriate database
+constraints. Use environment-based configuration with `.env.example` only;
+never include a real `.env`, credentials, or secrets in generated output or
+version control. Assume the MySQL database `Travelapp_NovMorning` already
+exists. Schema creation and sample data belong in versioned migration/bootstrap
+SQL files, not application startup.
+
+## Delivery and workflow
+
+Apply the prompts in this folder in order: first this general architecture,
+then `1_schema_prompt.txt`, `2_backend_fastapi_prompt.txt`, and
+`3_frontend_integration_prompt.txt`. Keep endpoints, SQL columns, models, and
+frontend expectations consistent across phases.
+
+Include focused tests, documentation with setup/run commands, and a clear
+execution flow. Validate syntax, imports, route registration, tests, and
+configuration handling. Do not run destructive migrations or alter a live
+database unless explicitly authorized. When completing the work, report the
+created structure, key decisions, tests run, and anything that still needs
+user configuration.

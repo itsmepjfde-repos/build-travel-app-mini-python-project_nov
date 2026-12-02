@@ -1,0 +1,31 @@
+You are creating the database schema for the Travel Booking application.
+Follow the project conventions and requirements in
+`4_general_instructions_prompt.txt` first.
+
+Create a MySQL schema script under `migrations/versions/` for the existing
+database `Travelapp_NovMorning`. Do not create the database itself; it already
+exists. Include only the tables and indexes the application needs:
+
+- `customers`: `customer_id`, `name`, `email`; customer ID is the primary key
+  and email is unique.
+- `flights`: `flight_id`, airline, source, destination, departure, price, and
+  available seat count.
+- `hotels`: `hotel_id`, name, city, nightly rate, and available room count.
+- `bookings`: `booking_id`, `customer_id`, `booking_type` (`flight` or
+  `hotel`), `item_id`, amount, and status (`pending` or `paid`). Include a
+  foreign key from bookings to customers.
+
+Use InnoDB, `utf8mb4`, appropriate string lengths, `DECIMAL` for money, and
+indexes useful for route, city, and booking-item lookups. Keep the booking
+shape compatible with the API: a booking has one `booking_type` and `item_id`.
+Document in a SQL comment that this polymorphic `item_id` cannot have a
+direct foreign key to both flights and hotels.
+
+If requested, include seed rows matching the existing sample JSON fixtures in
+`data/fixtures/`. Keep seed SQL clearly separate from DDL and state whether it
+is safe to rerun. Do not copy secrets or put credentials in the SQL script.
+Make sure all sample booking customer IDs exist before inserting bookings.
+
+Return the migration file path, table summary, and the exact command or
+instructions needed to apply it to the already-created database. Do not connect
+to or modify a live database unless explicitly authorized.

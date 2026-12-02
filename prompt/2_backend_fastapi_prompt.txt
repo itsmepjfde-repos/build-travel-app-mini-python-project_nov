@@ -1,0 +1,50 @@
+Implement the MySQL-backed backend for the Travel Booking application,
+following `4_general_instructions_prompt.txt` and the schema produced by
+`1_schema_prompt.txt`.
+
+Use the `src/travelapp/` package layout:
+
+- `api/v1/routes/`: thin FastAPI route handlers.
+- `schemas/`: Pydantic request/response models.
+- `services/`: validation, business rules, and transaction orchestration.
+- `repositories/`: parameterized SQL statements and row-to-dict conversion.
+- `db/`: connection-pool and transaction helpers.
+- `core/`: settings, errors, and logging.
+
+Use MySQL Connector/Python with a connection pool. Read connection settings
+from `TRAVEL_DB_HOST`, `TRAVEL_DB_PORT`, `TRAVEL_DB_USER`, `TRAVEL_DB_PASSWORD`,
+`TRAVEL_DB_NAME`, and `TRAVEL_DB_POOL_SIZE`; load local development values from
+the project `.env` file, but let process environment variables override it.
+Never hard-code, print, or commit credentials. Make connection cleanup and
+transaction commit/rollback behavior explicit.
+
+Implement these endpoints under `/api/v1`:
+
+- `GET /customers`, `GET /customers/{customer_id}`, `POST /customers`
+- `GET /flights`, `GET /flights/search?source=&destination=`,
+  `GET /flights/{flight_id}`, `POST /flights/{flight_id}/book`
+- `GET /hotels`, `GET /hotels/search?city=`, `GET /hotels/{hotel_id}`,
+  `POST /hotels/{hotel_id}/book`
+- `GET /bookings`
+- `GET /payments/{booking_id}/total`, `POST /payments/{booking_id}`
+- `GET /` health check
+
+Map persistence to these tables: customer operations use `customers`; searches
+and detail/list operations use `flights` or `hotels`; booking listings and
+payment operations use `bookings`. A successful flight booking must validate
+the customer, lock/check a flight, decrement seats, and insert a pending
+booking in one transaction. Hotel bookings do the equivalent for rooms and
+use a one-night amount. Payment must lock the booking and change pending to
+paid atomically. Reject missing records, duplicate customer email, invalid
+input, no remaining inventory, and repeated payments with clear HTTP status
+codes. Use parameterized SQL only.
+
+Keep the response fields compatible with the application and Streamlit UI:
+IDs, booking type, item ID, amount, and status; convert database decimals and
+datetimes to JSON-safe values. Prefer stable server-generated identifiers or
+another concurrency-safe approach; do not allocate IDs by an unlocked
+`MAX()+1` query.
+
+Include focused unit tests for business rules/transaction behavior and API
+route tests. Do not require a live database for unit tests. Return a concise
+summary of files, endpoint-to-table mapping, configuration, and test results.

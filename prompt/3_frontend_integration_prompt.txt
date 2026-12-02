@@ -1,0 +1,32 @@
+Implement and integrate the Streamlit frontend for the Travel Booking
+application, following `4_general_instructions_prompt.txt`,
+`1_schema_prompt.txt`, and `2_backend_fastapi_prompt.txt`.
+
+Put the Streamlit application in `apps/streamlit/app.py`. Use the backend at
+`TRAVEL_API_URL` (default `http://127.0.0.1:8000`) with the `/api/v1` prefix.
+Keep database credentials and direct SQL out of the frontend; all data access
+must go through the FastAPI endpoints.
+
+Provide UI sections for:
+
+- Customer registration and listing.
+- Flight search by source/destination, listing, and booking.
+- Hotel search by city, listing, and booking.
+- Booking listing and payment processing with the returned receipt.
+
+Use request timeouts, show API errors clearly, and avoid success messages when
+the request failed. Preserve the API response shape and handle empty results.
+
+Add a short, readable console log in the Streamlit left sidebar. For each API
+request, show the HTTP method and endpoint plus the configured database name,
+table(s), and expected operation (for example `SELECT`, `INSERT`, or `UPDATE`).
+Keep a bounded recent history and provide a clear-log control. Do not display
+credentials, passwords, request bodies, or sensitive customer data. Label the
+table information as the endpoint's expected database operation; the UI is
+not a SQL execution trace. The API server must remain responsible for actual
+database access.
+
+Test the UI without a live MySQL database by mocking HTTP responses where
+practical. Verify the sidebar log displays API calls and table-operation
+summaries, and ensure the UI points to the versioned API. Return run commands
+for API and Streamlit in separate terminals.
